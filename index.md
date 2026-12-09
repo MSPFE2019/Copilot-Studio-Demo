@@ -4,7 +4,6 @@ title: Caltrans Copilot Studio Demo
 ---
 
 <div class="assistant-shell">
-  <div class="assistant-shell-header">Caltrans Assistant Demo</div>
   <iframe
     title="Caltrans demo assistant"
     class="assistant-frame"

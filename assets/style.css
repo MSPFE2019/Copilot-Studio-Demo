@@ -107,20 +107,11 @@ body {
 .assistant-shell {
   display: block;
   width: 100%;
-  background: #f8fbff;
+  background: var(--white);
   border: 1px solid #c7d4e5;
-  border-top: 6px solid var(--caltrans-gold);
   border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-}
-
-.assistant-shell-header {
-  background: linear-gradient(90deg, var(--caltrans-navy), var(--caltrans-blue));
-  color: var(--white);
-  font-weight: 700;
-  font-size: 1.05rem;
-  padding: 0.65rem 0.9rem;
 }
 
 .assistant-frame {
