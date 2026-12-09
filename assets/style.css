@@ -39,9 +39,14 @@ body {
 }
 
 .cagov-link {
-  color: var(--white);
   text-decoration: none;
-  font-weight: 700;
+  line-height: 0;
+}
+
+.cagov-logo {
+  height: 24px;
+  width: auto;
+  display: block;
 }
 
 .utility-nav {
@@ -81,7 +86,7 @@ body {
 }
 
 .logo {
-  height: 54px;
+  height: 56px;
   width: auto;
   flex: 0 0 auto;
 }
@@ -101,6 +106,30 @@ body {
   border: 1px solid #d5dbe3;
   border-radius: 6px;
   padding: 1rem;
+}
+
+.assistant-shell {
+  background: #f8fbff;
+  border: 1px solid #c7d4e5;
+  border-top: 6px solid var(--caltrans-gold);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.assistant-shell-header {
+  background: linear-gradient(90deg, var(--caltrans-navy), var(--caltrans-blue));
+  color: var(--white);
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 0.65rem 0.9rem;
+}
+
+.assistant-frame {
+  width: 100%;
+  min-height: 80vh;
+  border: 0;
+  background: var(--white);
+  display: block;
 }
 
 .disclaimer {
